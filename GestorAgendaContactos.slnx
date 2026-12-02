@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GestorAgendaContactos.vcxproj" Id="e0e5ffcf-f31c-4859-b4c3-b9da7ea15af0" />
+</Solution>
